@@ -1,0 +1,18 @@
+{
+  "name": "project-showcase",
+  "version": "0.1.0",
+  "description": "Static GitHub project showcase",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "npx live-server --port=5173 .",
+    "preview": "node server.js",
+    "test": "echo \"No tests\" && exit 0"
+  },
+  "keywords": ["github","projects","showcase","static"],
+  "author": "tebohomkhuma",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
